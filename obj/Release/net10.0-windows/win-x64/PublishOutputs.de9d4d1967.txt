@@ -1,0 +1,2 @@
+C:\GitHubUploader\bin\Release\net10.0-windows\win-x64\publish\GitHubUploader.pdb
+C:\GitHubUploader\bin\Release\net10.0-windows\win-x64\publish\GitHubUploader.exe
